@@ -1,0 +1,1 @@
+To begin using the Image Encryption and Decryption project, simply clone the repository and follow the provided documentation. The documentation includes detailed instructions on how to integrate the library, perform encryption and decryption operations, and ensure the secure handling of encryption keys.
