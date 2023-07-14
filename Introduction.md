@@ -1,0 +1,1 @@
+Welcome to the Image Encryption and Decryption Library! This project provides a comprehensive solution for encrypting and decrypting image files using strong encryption algorithms (AES). By leveraging the power of encryption, this project aims to enhance the security and privacy of sensitive image data.
